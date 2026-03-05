@@ -1,0 +1,73 @@
+# -------------------------------
+# Unity generated folders/files
+# -------------------------------
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+UserSettings/
+
+# -------------------------------
+# OS generated files
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# IDE / Editor
+# -------------------------------
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider/JetBrains
+Assets/Plugins/Editor/JetBrains*
+
+# -------------------------------
+# Crash / Logs
+# -------------------------------
+*.log
+sysinfo.txt
+/[Mm]emoryCaptures/
+[Rr]ecordings/
+crashlytics-build.properties
+
+# -------------------------------
+# Unity build outputs
+# -------------------------------
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+
+# -------------------------------
+# Addressables & StreamingAssets temp files
+# -------------------------------
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/aa/*
+
+# -------------------------------
+# Optional: track large assets with Git LFS
+# -------------------------------
+# git lfs track "*.psd"
+# git lfs track "*.fbx"
+# git lfs track "*.png"
+# (не забудь выполнить git add .gitattributes после настройки LFS)

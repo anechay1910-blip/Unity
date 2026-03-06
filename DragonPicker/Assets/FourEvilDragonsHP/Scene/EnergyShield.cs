@@ -1,8 +1,10 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class EnergyShield : MonoBehaviour
 {
+    public TextMeshProUGUI scoreGT;
     void Update()
     {
         Vector3 mousePos2D = Mouse.current.position.ReadValue();
@@ -20,5 +22,17 @@ public class EnergyShield : MonoBehaviour
         {
             Destroy(Collided);
         }
+
+        int score = int.Parse(scoreGT.text);
+        score += 1;
+        scoreGT.text = score.ToString();
+    }
+
+    void Start()
+    {
+        GameObject scoreGO = GameObject.Find("Score");
+
+        scoreGT = scoreGO.GetComponent<TextMeshProUGUI>();
+        scoreGT.text = "0";
     }
 }
